@@ -1,0 +1,17 @@
+function Extra_para() {
+
+    let ex_para = false;//hide
+    document.querySelector("#learn-more-butt").addEventListener("click", function call() {
+        if (ex_para) {
+            document.querySelector("#learn-more p").style.display = "none";
+            ex_para = false
+        }
+        else {
+            document.querySelector("#learn-more p").style.display = "block";
+            ex_para = true;
+        }
+    
+    });
+}
+
+Extra_para();
